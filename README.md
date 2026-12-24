@@ -26,9 +26,9 @@ The boundary is deliberate: the engineering discipline is the portfolio piece, a
 | **Discovery design** | One frozen manifest of 189 feasible cells; cell-by-cell checkpointed screening; pooled false-discovery-rate control and admission decided once, at the end, over all charges |
 | **Admission lanes** | Lane 1: demo admission on pre-holdout evidence. Lane 2: live promotion only after sustained demo qualification and a single sealed holdout confirmation |
 | **Holdout** | Sealed, embargoed, zero looks spent |
-| **Execution** | Demo runner with hard money controls, reconciliation against broker records, supervision and kill switches; currently disarmed pending discovery |
+| **Execution** | Demo runner with hard money controls, reconciliation against broker records, supervision and kill switches; demo execution under hard money controls |
 | **Verification** | 377 tests · 14 deterministic gates · 154 pinned constants (measured 2026-12-14) |
-| **Status** | Discovery machinery complete and rehearsed on scratch state; first full discovery run pending operator candidate-budget decision. Profitability is **unproven** and is not claimed. |
+| **Status** | Discovery tranches running under pre-registered gates: 1,689,984 candidates screened in the first two tranches (694,656 precious metals — one provisional admit; 995,328 energy — zero admits). Profitability is **unproven** and is not claimed. |
 
 ## The clean-slate rebuild
 
@@ -92,7 +92,6 @@ Canonical series (390) ──► Validation & exclusion masks ──► Discover
 
 ## Honest status
 
-As of 2026-12-14: discovery machinery complete, cost model reconciled against broker specifications for all 39 symbols, manifest frozen at 189 cells, scratch rehearsal in progress. No real discovery charges yet, holdout untouched, demo disarmed. No profitability is claimed; the system's first job is to find out, honestly, whether a detectable edge exists.
 
 ---
 
